@@ -85,13 +85,13 @@ export const projectsData = [
   {
     id: "edugrade-eraport",
     number: "03",
-    category: "WEB APPLICATION / ACADEMIC",
+    category: "FULL-STACK / ACADEMIC SAAS",
     title: "EduGrade E-Raport",
     shortDesc:
-      "A multi-role academic grade processing and digital report card web system with automated weighted score calculation and one-click PDF transcript generation.",
+      "A redesigned multi-role academic grade management and digital report card platform featuring real-time weighted score calculation, interactive analytics, and formatted PDF transcripts.",
     fullDesc:
-      "Developed a structured academic information system serving Administrators, Subject Teachers, and Students. Automates final grade calculation from coursework, midterm, and final exam weights while providing role-specific dashboards and downloadable PDF grade reports.",
-    techStack: ["Python", "Flask", "MySQL", "JavaScript"],
+      "Developed and redesigned a modern SaaS-inspired academic information system serving Administrators, Subject Teachers, and Students. Automates weighted final grade computation (30% Assignment, 30% Midterm, 40% Final Exam) with live score previews, Chart.js performance analytics, role-specific dashboards, and formatted ReportLab PDF grade reports.",
+    techStack: ["Python", "Flask", "MySQL", "JavaScript", "Chart.js", "ReportLab"],
     images: [
       "/projects/edugrade-log.png",
       "/projects/edugrade-dash.png",
@@ -101,14 +101,14 @@ export const projectsData = [
     githubUrl: "https://github.com/Zakyy2ru/edugrade-eraport",
     liveDemoUrl: "",
     metrics: [
-      { label: "User Roles", value: "Admin, Guru, Siswa" },
+      { label: "User Portals", value: "Admin, Guru, Siswa" },
       { label: "Grading Formula", value: "30% / 30% / 40%" },
-      { label: "Export Format", value: "Automated PDF" },
+      { label: "PDF Reporting", value: "ReportLab A4" },
     ],
     highlights: [
-      "Implemented 3-tier role-based access control separating Admin master CRUD, Teacher score input, and Student grade portal views.",
-      "Automated final score computation (30% Assignment + 30% Midterm + 40% Final Exam) and pass/fail status classification.",
-      "Built structured relational models (Guru, Siswa, Nilai) in MySQL with search filtering and PDF grade report downloads.",
+      "Redesigned the entire interface into a cohesive 15-template multi-role SaaS workspace separating Admin master CRUD, Teacher grading workflows, and Student report card views.",
+      "Built an interactive Teacher grading interface with real-time weighted score calculation (30% Assignment + 30% Midterm + 40% Final Exam), instant KKM 70 pass/fail previews, and Chart.js weight visualizations.",
+      "Engineered automated A4 PDF transcript generation using ReportLab featuring class KPI summaries, pass rate statistics, color-coded status badges, and teacher signature blocks.",
     ],
   },
   {

@@ -22,10 +22,17 @@ function ProjectCard({ project, onSelectProject }) {
     setCurrentSlide((prev) => (prev === images.length - 1 ? 0 : prev + 1));
   };
 
+  const isPortraitSlide =
+    project.portraitSlides && project.portraitSlides.includes(currentSlide);
+
   return (
     <article
       onClick={() => onSelectProject(project)}
-      className="group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-slate-800/80 bg-[#0D1424] transition-all duration-300 hover:-translate-y-1 hover:border-sky-500/40 hover:shadow-xl hover:shadow-sky-950/20"
+      className={`group flex cursor-pointer flex-col overflow-hidden rounded-2xl border bg-[#0D1424] transition-all duration-300 hover:-translate-y-1 hover:border-sky-500/40 hover:shadow-xl hover:shadow-sky-950/20 ${
+        project.isNew
+          ? "border-sky-500/40 ring-1 ring-sky-500/15"
+          : "border-slate-800/80"
+      }`}
     >
       {/* Top Preview Window */}
       <div className="relative h-56 w-full overflow-hidden border-b border-slate-800/80 bg-[#0A101D] p-4 sm:h-60">
@@ -52,9 +59,11 @@ function ProjectCard({ project, onSelectProject }) {
             <img
               src={images[currentSlide]}
               alt={`${project.title} screenshot ${currentSlide + 1}`}
-              className={`h-full w-full object-cover object-top transition duration-500 ${
-                project.invertImage ? "invert hue-rotate-180 opacity-90" : ""
-              }`}
+              className={`h-full w-full transition duration-500 ${
+                isPortraitSlide
+                  ? "object-contain py-1"
+                  : "object-cover object-top"
+              } ${project.invertImage ? "invert hue-rotate-180 opacity-90" : ""}`}
             />
 
             {/* Left / Right Slide Controls */}
@@ -105,10 +114,18 @@ function ProjectCard({ project, onSelectProject }) {
       {/* Card Body */}
       <div className="flex flex-1 flex-col justify-between p-6">
         <div>
-          <div className="flex items-center justify-between">
-            <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-sky-400">
-              {project.category}
-            </span>
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              {project.isNew && (
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-emerald-300">
+                  <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
+                  NEW
+                </span>
+              )}
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-sky-400">
+                {project.category}
+              </span>
+            </div>
             <span className="font-mono text-xs text-slate-600">
               {project.number}
             </span>
@@ -167,7 +184,7 @@ function ProjectCard({ project, onSelectProject }) {
                   href={project.liveDemoUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1 text-sky-400 transition hover:text-sky-300"
+                  className="inline-flex items-center gap-1 font-semibold text-sky-400 transition hover:text-sky-300"
                 >
                   <span>Live Demo</span>
                   <ExternalLink className="h-3.5 w-3.5" />
@@ -199,11 +216,11 @@ export default function Projects({ onSelectProject }) {
             </p>
           </div>
           <span className="font-mono text-[11px] uppercase tracking-wider text-slate-500">
-            4 PROJECTS • CASE STUDIES
+            {projectsData.length} PROJECTS • CASE STUDIES
           </span>
         </div>
 
-        {/* 2x2 Project Cards Grid */}
+        {/* Project Cards Grid */}
         <div className="mt-12 grid gap-7 md:grid-cols-2">
           {projectsData.map((project) => (
             <ProjectCard

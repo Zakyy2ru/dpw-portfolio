@@ -25,8 +25,39 @@ export const profileData = {
 
 export const projectsData = [
   {
-    id: "valorant-role-recommender",
+    id: "kopi-ruang-pos",
     number: "01",
+    isNew: true,
+    category: "FULL-STACK / CAFE POS & QR ORDER",
+    title: "Kopi & Ruang — Cafe POS & QR Self-Order",
+    shortDesc:
+      "A full-stack café Point of Sale, QR table self-ordering, and real-time kitchen queue web application built with Next.js, TypeScript, Prisma ORM, and cloud MySQL.",
+    fullDesc:
+      "Designed and built an end-to-end café operational platform unifying three connected workflows: mobile-first QR table self-ordering for customers (with drink customization, 10% PB1 tax calculation, and QRIS/cashier payment choices), a PIN-protected Cashier POS terminal with active shift and stock management, and a real-time Kitchen Display & Live Queue board powered by Server-Sent Events (SSE). Deployed on Vercel with an Aiven cloud MySQL database.",
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma ORM", "MySQL", "SSE"],
+    images: [
+      "/projects/kopi-ruang-pos.png",
+      "/projects/kopi-ruang-menu.png",
+      "/projects/kopi-ruang-custom.png",
+    ],
+    portraitSlides: [1, 2],
+    invertImage: false,
+    githubUrl: "https://github.com/Zakyy2ru/kopi-ruang-app",
+    liveDemoUrl: "https://kopi-ruang-app.vercel.app",
+    metrics: [
+      { label: "Order Channels", value: "QR Self-Order & POS" },
+      { label: "Realtime Sync", value: "Server-Sent Events" },
+      { label: "Cloud Stack", value: "Vercel + Aiven MySQL" },
+    ],
+    highlights: [
+      "Built a mobile-first QR table ordering experience supporting ice/sugar customization, automatic 10% PB1 tax calculation, and live table status updates.",
+      "Engineered a PIN-authenticated Cashier POS terminal with active shift tracking, inventory deduction, and menu/stock management.",
+      "Implemented a real-time Kitchen Display System (KDS) and Live Queue ticker synchronized via Server-Sent Events (SSE) with atomic Prisma database transactions.",
+    ],
+  },
+  {
+    id: "valorant-role-recommender",
+    number: "02",
     category: "MACHINE LEARNING / WEB APP",
     title: "Valorant Role Recommender",
     shortDesc:
@@ -55,7 +86,7 @@ export const projectsData = [
   },
   {
     id: "zkcell-pos-ppob",
-    number: "02",
+    number: "03",
     category: "FULL-STACK / POS & PPOB",
     title: "ZKCELL Counter System",
     shortDesc:
@@ -84,7 +115,7 @@ export const projectsData = [
   },
   {
     id: "edugrade-eraport",
-    number: "03",
+    number: "04",
     category: "FULL-STACK / ACADEMIC SAAS",
     title: "EduGrade E-Raport",
     shortDesc:
@@ -113,7 +144,7 @@ export const projectsData = [
   },
   {
     id: "school-company-profile",
-    number: "04",
+    number: "05",
     category: "SYSTEM ANALYSIS / DATABASE DESIGN",
     title: "School Company Profile & PPDB Portal",
     shortDesc:
@@ -151,12 +182,12 @@ export const skillsData = [
   {
     category: "Frontend",
     icon: "Code2",
-    items: ["React", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap"],
+    items: ["Next.js", "React", "TypeScript", "JavaScript", "Tailwind CSS", "Bootstrap"],
   },
   {
     category: "Database & DevOps",
     icon: "Database",
-    items: ["MySQL", "SQLite", "Docker", "Git", "Socket.io"],
+    items: ["MySQL", "SQLite", "Prisma ORM", "Docker", "Git", "Socket.io"],
   },
   {
     category: "System Analysis",

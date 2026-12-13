@@ -56,8 +56,39 @@ export const projectsData = [
     ],
   },
   {
-    id: "valorant-role-recommender",
+    id: "zk-fotocopy-pos",
     number: "02",
+    isNew: true,
+    category: "FULL-STACK / RETAIL POS & INVENTORY",
+    title: "ZK FOTOCOPY — Retail Inventory & POS System",
+    shortDesc:
+      "A production retail inventory and Point of Sale web application featuring multi-unit stock conversion, Excel bulk import/export, PIN role access, and 57mm thermal receipt printing.",
+    fullDesc:
+      "Built and deployed a production web-based Point of Sale (POS) and inventory management platform for a retail stationery and copy shop. The system unifies an Owner dashboard for multi-unit inventory management (Pcs, Lusin, Gross, Box, Dus, Roll), low-stock warnings, and Excel bulk upserts with a mobile-first Cashier terminal supporting barcode scanning, automatic unit-to-piece stock deduction, and 57mm ESC/POS & Bluetooth thermal receipt printing.",
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma ORM", "MySQL", "SheetJS"],
+    images: [
+      "/projects/zk-fotocopy-inventori.png",
+      "/projects/zk-fotocopy-kasir.jpeg",
+      "/projects/zk-fotocopy-checkout.jpeg",
+    ],
+    portraitSlides: [1, 2],
+    invertImage: false,
+    githubUrl: "",
+    liveDemoUrl: "",
+    metrics: [
+      { label: "Unit Conversion", value: "6 Packaging Tiers" },
+      { label: "Access Control", value: "Owner & Staff PIN" },
+      { label: "Receipt Output", value: "57mm ESC/POS" },
+    ],
+    highlights: [
+      "Engineered a multi-unit inventory and cashier engine supporting Pcs, Lusin, Gross, Box, Dus, and Roll pricing with real-time base-unit stock deduction upon checkout.",
+      "Implemented Role-Based Access Control (RBAC) via PIN login and route/API protection separating Owner inventory controls from mobile-friendly Cashier operations.",
+      "Built bulk Excel product import/export with supplier autocomplete memory, automated low-stock alerts, and direct 57mm thermal receipt generation.",
+    ],
+  },
+  {
+    id: "valorant-role-recommender",
+    number: "03",
     category: "MACHINE LEARNING / WEB APP",
     title: "Valorant Role Recommender",
     shortDesc:
@@ -86,7 +117,7 @@ export const projectsData = [
   },
   {
     id: "zkcell-pos-ppob",
-    number: "03",
+    number: "04",
     category: "FULL-STACK / POS & PPOB",
     title: "ZKCELL Counter System",
     shortDesc:
@@ -115,7 +146,7 @@ export const projectsData = [
   },
   {
     id: "edugrade-eraport",
-    number: "04",
+    number: "05",
     category: "FULL-STACK / ACADEMIC SAAS",
     title: "EduGrade E-Raport",
     shortDesc:
@@ -144,7 +175,7 @@ export const projectsData = [
   },
   {
     id: "school-company-profile",
-    number: "05",
+    number: "06",
     category: "SYSTEM ANALYSIS / DATABASE DESIGN",
     title: "School Company Profile & PPDB Portal",
     shortDesc:

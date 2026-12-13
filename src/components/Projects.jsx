@@ -5,6 +5,7 @@ import {
   ChevronRight,
   ExternalLink,
   Github,
+  Lock,
 } from "lucide-react";
 import { projectsData } from "../data/portfolioData";
 
@@ -160,15 +161,22 @@ function ProjectCard({ project, onSelectProject }) {
             className="mt-5 flex items-center justify-between border-t border-slate-800/70 pt-4 text-xs font-medium"
             onClick={(e) => e.stopPropagation()}
           >
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1.5 text-slate-400 transition hover:text-white"
-            >
-              <Github className="h-3.5 w-3.5" />
-              <span>GitHub</span>
-            </a>
+            {project.githubUrl ? (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 text-slate-400 transition hover:text-white"
+              >
+                <Github className="h-3.5 w-3.5" />
+                <span>GitHub</span>
+              </a>
+            ) : (
+              <span className="inline-flex items-center gap-1.5 text-slate-500">
+                <Lock className="h-3.5 w-3.5 text-amber-400/80" />
+                <span>Private Client</span>
+              </span>
+            )}
 
             <div className="flex items-center gap-4">
               <button

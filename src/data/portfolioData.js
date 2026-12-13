@@ -62,10 +62,10 @@ export const projectsData = [
     category: "FULL-STACK / RETAIL POS & INVENTORY",
     title: "ZK FOTOCOPY — Retail Inventory & POS System",
     shortDesc:
-      "A production retail inventory and Point of Sale web application featuring multi-unit stock conversion, Excel bulk import/export, PIN role access, and 57mm thermal receipt printing.",
+      "A production retail inventory and Point of Sale web application featuring multi-unit stock conversion, camera barcode scanning, ExcelJS bulk import/export, PIN role access, and 57mm thermal receipt printing.",
     fullDesc:
-      "Built and deployed a production web-based Point of Sale (POS) and inventory management platform for a retail stationery and copy shop. The system unifies an Owner dashboard for multi-unit inventory management (Pcs, Lusin, Gross, Box, Dus, Roll), low-stock warnings, and Excel bulk upserts with a mobile-first Cashier terminal supporting barcode scanning, automatic unit-to-piece stock deduction, and 57mm ESC/POS & Bluetooth thermal receipt printing.",
-    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma ORM", "MySQL", "SheetJS"],
+      "Built and deployed a production web-based Point of Sale (POS) and inventory management platform for a retail stationery and copy shop. The system unifies an Owner dashboard for multi-unit inventory management (Pcs, Lusin, Gross, Box, Dus, Roll), low-stock warnings, and ExcelJS bulk upserts with a mobile-first Cashier terminal supporting camera barcode scanning, automatic unit-to-piece stock deduction, and 57mm ESC/POS & Bluetooth thermal receipt printing.",
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma ORM", "PostgreSQL", "ExcelJS", "ZXing Barcode"],
     images: [
       "/projects/zk-fotocopy-inventori.png",
       "/projects/zk-fotocopy-kasir.jpeg",
@@ -81,9 +81,9 @@ export const projectsData = [
       { label: "Receipt Output", value: "57mm ESC/POS" },
     ],
     highlights: [
-      "Engineered a multi-unit inventory and cashier engine supporting Pcs, Lusin, Gross, Box, Dus, and Roll pricing with real-time base-unit stock deduction upon checkout.",
-      "Implemented Role-Based Access Control (RBAC) via PIN login and route/API protection separating Owner inventory controls from mobile-friendly Cashier operations.",
-      "Built bulk Excel product import/export with supplier autocomplete memory, automated low-stock alerts, and direct 57mm thermal receipt generation.",
+      "Engineered a multi-unit inventory and cashier engine supporting Pcs, Lusin, Gross, Box, Dus, and Roll pricing with atomic base-unit stock deduction upon checkout.",
+      "Integrated browser-based camera barcode scanning (ZXing & html5-qrcode) alongside Role-Based Access Control (RBAC) via PIN login separating Owner controls from mobile Cashier operations.",
+      "Built bulk Excel product import/export using ExcelJS with supplier autocomplete memory, proactive low-stock alerts, and direct 57mm thermal receipt generation.",
     ],
   },
   {
